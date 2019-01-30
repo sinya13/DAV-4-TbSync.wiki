@@ -1,11 +1,11 @@
-General
+Главное
 
-    * About
-    * Download & Install
-    * Compatibility list
+    * "Provider of CalDAV & CardDAV":
+    * "Скачать & Установить":
+    * "Список совместимости":
 
-Troubleshooting
+Устранение проблем
 
-    * Adding multiple accounts from the same server
+    * "Добавление нескольких аккаунтов с одного сервера":
 
 ⇦ "вернуться в вики TbSync":https://github.com/sinya13/TbSync/wiki
