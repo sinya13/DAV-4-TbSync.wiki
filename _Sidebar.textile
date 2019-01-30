@@ -1,7 +1,7 @@
 Главное
 
     * "О Provider of CalDAV & CardDAV":https://github.com/sinya13/DAV-4-TbSync/wiki/%D0%9E-Provider-of-CalDAV-&-CardDAV
-    * "Скачать & Установить":
+    * "Скачать & Установить":https://github.com/sinya13/DAV-4-TbSync/wiki/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-&-%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C
     * "Список совместимости":
 
 Устранение проблем
