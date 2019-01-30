@@ -1,4 +1,4 @@
-This provider add-on adds CalDAV & CardDAV synchronization capabilities to TbSync.
+Это дополнение-провайдер добавляет в TbSync возможность синхронизации протоколом  CalDAV & CardDAV.
 
 ![](https://raw.githubusercontent.com/jobisoft/DAV-4-TbSync/master/screenshots/AddAccount.png)
 
