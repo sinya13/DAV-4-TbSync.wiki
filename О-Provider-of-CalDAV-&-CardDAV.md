@@ -2,7 +2,7 @@
 
 ![](https://raw.githubusercontent.com/jobisoft/DAV-4-TbSync/master/screenshots/AddAccount.png)
 
-Most CalDAV & CardDAV servers provide a discovery service, which allows to use just the plain server name (FQDN) like "cloud.server.com" as server URL. TbSync will find all available calendars and address books and there is no need to know any specific URLs for individual address books or calendars. If this does not work because your server does not provide the discovery service, you have to enter the full path to the dav server itself, like "cloud.server.com/SOGo/dav".
+Большинство серверов CalDAV и CardDAV предоставляют службу обнаружения, которая позволяет использовать в качестве URL-адреса сервера только простое имя сервера (FQDN), например «cloud.server.com». TbSync найдет все доступные календари и адресные книги, и нет необходимости знать какие-либо конкретные URL-адреса для отдельных адресных книг или календарей. Если это не работает из-за того, что ваш сервер не предоставляет службу обнаружения, вы должны ввести полный путь к самому серверу dav, например «cloud.server.com/SOGo/dav».
 
 Этот провайдер также включает в себя некоторые предварительно определенные профили настройки для простой настройки аккаунтов iCloud, Yahoo!, Fruux и других:
 
