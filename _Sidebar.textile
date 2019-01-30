@@ -1,6 +1,6 @@
 Главное
 
-    * "Provider of CalDAV & CardDAV":
+    * "О Provider of CalDAV & CardDAV":
     * "Скачать & Установить":
     * "Список совместимости":
 
