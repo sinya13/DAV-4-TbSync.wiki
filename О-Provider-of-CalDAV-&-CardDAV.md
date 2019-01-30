@@ -8,4 +8,4 @@ This provider also includes some pre-defined service profiles for easy setup of 
 
 ![](https://raw.githubusercontent.com/jobisoft/DAV-4-TbSync/master/screenshots/sercviceselection.png)
 
-This provider is not actually implementing the CalDAV protocol, but will add the found calendars to lightning and let lightning handle the sync.
+Этот провайдер на самом деле не реализует протокол CalDAV, но добавит найденные календари к Lightning и позволит Lightning управлять синхронизацией.
